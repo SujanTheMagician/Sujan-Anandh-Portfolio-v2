@@ -235,7 +235,7 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
   .sk-col{flex:unset;width:100%;}
 
   /* PROJECTS */
-  #s4 .proj-grid{grid-template-columns:1fr 1fr;gap:8px;max-width:100%;}
+  #s4 .proj-grid{grid-template-columns:1fr 1fr;gap:8px;max-width:100%;max-height:calc(100vh - 200px);overflow-y:auto;}
   .pc{height:140px;}
   .pc-front,.pc-back{padding:11px;}
   .pc-name{font-size:11px;}
@@ -358,7 +358,7 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
       <div class="edot" style="background:#34d399;box-shadow:0 0 8px rgba(52,211,153,.4);"></div>
       <div>
         <div class="erole">Frontend Developer Intern</div>
-        <div class="eorg" style="color:#6effd8;">ATIUM Sports — SCermlind Healthcare Innovations</div>
+        <div class="eorg" style="color:#6effd8;">ATIUM Sports — Scermlind Healthcare Innovations Private Limited</div>
         <div class="eper">May 2026 – Present · Chennai, India</div>
         <div class="epts">
           <div class="ept"><span class="earr">›</span>Building the ATIUM Sports platform in React — Competition tab UI/UX redesign, athlete profiles, sports resume feature with PDF export.</div>
@@ -425,6 +425,57 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
     <div class="pc-wrap">
       <div class="pc">
         <div class="pc-front">
+          <div class="pc-icon">📱</div>
+          <div class="pc-name">Squad Hub</div>
+          <div class="pc-sub" style="color:#c4b5fd;">Android App</div>
+          <div class="pc-desc">Notes, projects, chat and deadlines for three Kalvium squads at AMET.</div>
+          <div class="pc-tags"><span class="ptag">React Native</span><span class="ptag">Expo</span><span class="ptag">Supabase</span></div>
+        </div>
+        <div class="pc-back">
+          <div class="pc-back-title">Squad Hub</div>
+          <div class="pc-back-desc">Private student app with live chat, push notifications and a leaderboard.</div>
+          <a href="https://github.com/SujanTheMagician/Squad-Hub" target="_blank" class="pc-gh-link">View on GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pc-wrap">
+      <div class="pc">
+        <div class="pc-front">
+          <div class="pc-icon">🧠</div>
+          <div class="pc-name">ProjectAI</div>
+          <div class="pc-sub" style="color:#6effd8;">AI Planner</div>
+          <div class="pc-desc">Turns a startup idea into a software blueprint using Gemini.</div>
+          <div class="pc-tags"><span class="ptag">Next.js</span><span class="ptag">TypeScript</span><span class="ptag">Prisma</span></div>
+        </div>
+        <div class="pc-back">
+          <div class="pc-back-title">ProjectAI</div>
+          <div class="pc-back-desc">Generates the architecture, database schema, APIs and roadmap for an idea.</div>
+          <a href="https://github.com/SujanTheMagician/ProjectAI" target="_blank" class="pc-gh-link">View on GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pc-wrap">
+      <div class="pc">
+        <div class="pc-front">
+          <div class="pc-icon">🎓</div>
+          <div class="pc-name">Experience Ledger</div>
+          <div class="pc-sub" style="color:#93c5fd;">Full-stack App</div>
+          <div class="pc-desc">Students log experience, mentors verify it, placement cells see the analytics.</div>
+          <div class="pc-tags"><span class="ptag">React</span><span class="ptag">Express</span><span class="ptag">PostgreSQL</span></div>
+        </div>
+        <div class="pc-back">
+          <div class="pc-back-title">Experience Ledger</div>
+          <div class="pc-back-desc">Verified record of student internships and projects, with role-based access.</div>
+          <a href="https://github.com/SujanTheMagician/Experience-Ledger" target="_blank" class="pc-gh-link">View on GitHub →</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="pc-wrap">
+      <div class="pc">
+        <div class="pc-front">
           <div class="pc-icon">💰</div>
           <div class="pc-name">FinanceOS</div>
           <div class="pc-sub" style="color:#6effd8;">Finance Dashboard</div>
@@ -468,41 +519,7 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
         <div class="pc-back">
           <div class="pc-back-title">ResumeForge</div>
           <div class="pc-back-desc">Build and export professional resumes with live preview and multiple templates.</div>
-          <a href="https://github.com/SujanTheMagician/Resume-Builder-" target="_blank" class="pc-gh-link">View on GitHub →</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="pc-wrap">
-      <div class="pc">
-        <div class="pc-front">
-          <div class="pc-icon">✈️</div>
-          <div class="pc-name">Tourism Website</div>
-          <div class="pc-sub" style="color:#6effd8;">Travel Platform</div>
-          <div class="pc-desc">Immersive travel destination showcase with galleries and booking info.</div>
-          <div class="pc-tags"><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
-        </div>
-        <div class="pc-back">
-          <div class="pc-back-title">Tourism Website</div>
-          <div class="pc-back-desc">Visually rich travel platform showcasing destinations with smooth animations.</div>
-          <a href="https://github.com/SujanTheMagician/Tourism-Website" target="_blank" class="pc-gh-link">View on GitHub →</a>
-        </div>
-      </div>
-    </div>
-
-    <div class="pc-wrap">
-      <div class="pc">
-        <div class="pc-front">
-          <div class="pc-icon">🍽️</div>
-          <div class="pc-name">Cuisine Wonders</div>
-          <div class="pc-sub" style="color:#93c5fd;">Multi-page App</div>
-          <div class="pc-desc">Multi-page cuisine exploration app with recipes, categories and search.</div>
-          <div class="pc-tags"><span class="ptag">MPA</span><span class="ptag">HTML</span><span class="ptag">CSS</span><span class="ptag">JS</span></div>
-        </div>
-        <div class="pc-back">
-          <div class="pc-back-title">Cuisine Wonders</div>
-          <div class="pc-back-desc">Multi-page food exploration app with recipe discovery and category navigation.</div>
-          <a href="https://github.com/SujanTheMagician/MPA-Cuisine-Wonders-Project" target="_blank" class="pc-gh-link">View on GitHub →</a>
+          <a href="https://github.com/SujanTheMagician/Resume-Builder" target="_blank" class="pc-gh-link">View on GitHub →</a>
         </div>
       </div>
     </div>
@@ -546,7 +563,7 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
       <div class="jbody">
         <div class="jyear">May 2026</div>
         <div class="jtitle">Frontend Developer, ATIUM Sports</div>
-        <div class="jdesc">Joined SCermlind Healthcare Innovations to build ATIUM Sports — a live sports management SaaS. Working on Competition tabs, athlete profiles and sports resumes.</div>
+        <div class="jdesc">Joined Scermlind Healthcare Innovations Private Limited to build ATIUM Sports — a live sports management SaaS. Working on Competition tabs, athlete profiles and sports resumes.</div>
       </div>
     </div>
     <div class="jitem">
@@ -582,8 +599,6 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
         <a href="https://github.com/SujanTheMagician" target="_blank" class="ct-a">GitHub</a>
         <div class="ct-div"></div>
         <a href="https://www.linkedin.com/in/sujan-anandh-227253212" target="_blank" class="ct-a">LinkedIn</a>
-        <div class="ct-div"></div>
-        <a href="tel:+918438339737" class="ct-a">+91 84383 39737</a>
       </div>
     </div>
   </div>
