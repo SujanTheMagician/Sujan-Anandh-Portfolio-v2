@@ -11,7 +11,7 @@
 html,body{width:100%;background:#060608;scrollbar-width:none;}
 html::-webkit-scrollbar{display:none;}
 body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hidden;cursor:none;}
-*{cursor:none!important;}
+@media (hover:hover) and (pointer:fine){body,*{cursor:none!important;}}
 #webgl{position:fixed;inset:0;width:100%;height:100%;z-index:1;}
 #cIn{position:fixed;width:8px;height:8px;background:#fff;border-radius:50%;pointer-events:none;z-index:9999;transform:translate(-50%,-50%);}
 #cOut{position:fixed;width:36px;height:36px;border:1.5px solid rgba(255,255,255,.5);border-radius:50%;pointer-events:none;z-index:9998;transform:translate(-50%,-50%);transition:width .25s,height .25s;}
@@ -261,6 +261,63 @@ body{min-height:1050vh;font-family:'Outfit',sans-serif;color:#fff;overflow-x:hid
   .hdr-cta{display:none;}
 }
 
+
+/* ═══════════════════════════════════════════
+   UI/UX POLISH — Accessibility, Contrast & Craft
+   ═══════════════════════════════════════════ */
+html,body{-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale;text-rendering:optimizeLegibility;}
+::selection{background:rgba(200,160,50,.32);color:#fff;}
+
+/* Only hide native cursor on fine-pointer hover devices */
+@media (hover: none), (pointer: coarse) {
+  body,*{cursor:auto !important;}
+  #cIn,#cOut{display:none !important;}
+}
+
+/* Accessible keyboard focus outlines */
+a:focus-visible,button:focus-visible,.pc:focus-visible{
+  outline:2px solid #93c5fd;
+  outline-offset:3px;
+  border-radius:8px;
+}
+
+/* Elevated header glassmorphism & legibility */
+.hdr{
+  background:rgba(6,6,8,.38);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.08);
+}
+
+/* Richer glass card contrast over 3D WebGL canvas */
+.ecard{
+  background:rgba(8,10,16,.58);
+  border-color:rgba(255,255,255,.1);
+  transition:border-color .25s ease,transform .25s ease,background .25s ease;
+}
+.ecard:hover{
+  border-color:rgba(255,255,255,.22);
+  background:rgba(12,15,24,.68);
+  transform:translateY(-2px);
+}
+.pc-front{
+  background:rgba(8,10,16,.58);
+  backdrop-filter:blur(10px);
+  -webkit-backdrop-filter:blur(10px);
+  border:1px solid rgba(255,255,255,.12);
+  box-shadow:0 8px 28px rgba(0,0,0,.32);
+}
+.pc-wrap:focus-within .pc{transform:rotateY(180deg);}
+
+/* Respect reduced motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,*::before,*::after{
+    animation-duration:.01ms !important;
+    animation-iteration-count:1 !important;
+    transition-duration:.01ms !important;
+    scroll-behavior:auto !important;
+  }
+}
 </style>
 </head>
 <body>
